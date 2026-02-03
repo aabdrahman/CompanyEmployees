@@ -52,3 +52,7 @@ CodeCoverage/
 *.VisualState.xml
 TestResult.xml
 nunit-*.xml
+/.vs/CompanyEmployees/DesignTimeBuild
+/.vs/CompanyEmployees/FileContentIndex
+/.vs/CompanyEmployees/v17
+/.vs/CompanyEmployees/v18

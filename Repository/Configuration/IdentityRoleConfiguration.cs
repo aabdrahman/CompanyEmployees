@@ -1,0 +1,32 @@
+﻿using Entities.Models;
+using Microsoft.AspNetCore.Identity;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore.Metadata.Builders;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Repository.Configuration;
+
+public class IdentityRoleConfiguration : IEntityTypeConfiguration<IdentityRole>
+{
+    public void Configure(EntityTypeBuilder<IdentityRole> builder)
+    {
+        builder.HasData
+        (
+            new Role
+            { 
+                Name = "Manager",
+                NormalizedName = "MANAGER"
+            },
+            new Role
+            {
+                Name = "Administrator",
+                NormalizedName = "ADMINISTRATOR"
+            }
+        );
+
+    }
+}
